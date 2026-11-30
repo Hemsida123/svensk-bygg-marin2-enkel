@@ -1,0 +1,14 @@
+SVENSK BYGG & MARIN — UPPDATERAD 30 NOVEMBER 2026
+
+Ladda upp innehållet i denna mapp: index.html, alla undersidor, original-refined.css, script.js, favicon.svg, assets och övriga medföljande filer. Behåll mappstrukturen. Indexfilen ensam innehåller inte bilder eller formgivning.
+
+GitHub Pages: lägg innehållet i publiceringsmappens rot. Filen .nojekyll ska följa med. Ingen installation eller byggning behövs.
+Webbhotell: ladda upp innehållet till public_html. .htaccess innehåller 301-vidarekopplingar för de tidigare tjänsteadresserna på Apache. På GitHub finns även motsvarande HTML-vidarekopplingar.
+
+Kontaktknappar öppnar telefon eller mejlapp. Inget serverformulär används. Mottagare: stellan@svenskbyggomarin.se, telefon: 070-518 73 30.
+
+SEO: titlar, beskrivningar, canonical, strukturerad företags-/tjänstedata, sitemap.xml och robots.txt är inställda för https://www.svenskbyggomarin.se/. Vid permanent byte av domän behöver dessa anpassas. Googleplaceringar kan inte garanteras.
+
+Utseendet följer kundens nuvarande webbplats, med originalets logotyp, repmotiv, huvudbilder, färger och navigering. Omdömet länkar till Reco och visar att kundrelationen inte har verifierats av Reco.
+
+Tidigare version är säkerhetskopierad separat och ingår inte i uppladdningspaketet.
